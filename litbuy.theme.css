@@ -1,0 +1,140 @@
+/**
+ * @name Litbuy Theme
+ * @version 1.5
+ * @author Swifty
+ * @description Clean Litbuy theme-Swifty
+ * @source https://github.com/Swifty-bit/litbuy
+ * @updateUrl https://raw.githubusercontent.com/Swifty-bit/litbuy/main/litbuy.theme.css
+*/
+
+:root {
+  --yellow: #ffcc00;
+  --lit-orange: #f26522;
+  --bg-dark: #0a0a0a;
+  --bg-secondary: #0d0d0d;
+  --litbuy-logo: url("https://files.catbox.moe/dyf7fy.png");
+  --litbuy-banner: url("https://files.catbox.moe/phvglq.png");
+}
+
+html, body, * {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="%23ffcc00" d="M0,0 L0,16 L4,12 L7,19 L10,18 L7,11 L13,11 Z" stroke="black" stroke-width="1"/></svg>'), auto !important;
+}
+
+[class*="tutorialContainer"] [class*="childWrapper"] {
+  background: var(--litbuy-logo) center/70% no-repeat !important; 
+  background-color: var(--yellow) !important;
+  border-radius: 50% !important;
+}
+
+[class*="tutorialContainer"] [class*="childWrapper"] svg {
+  display: none !important;
+}
+
+[class*="sidebar"] nav::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 120px;
+  background: var(--litbuy-banner) center/cover no-repeat;
+  border-bottom: 2px solid var(--yellow);
+  margin-bottom: 10px;
+  filter: brightness(1.4) contrast(1.1); 
+}
+
+[class*="panels__"]::after {
+  content: "Code Swifty";
+  display: block;
+  font-size: 9px;
+  color: var(--yellow);
+  opacity: 0.3;
+  text-align: center;
+  padding: 4px 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: bold;
+  border-top: 1px solid rgba(255, 204, 0, 0.1);
+  pointer-events: none;
+}
+
+[class*="chatContent"]::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  height: 350px;
+  background-image: var(--litbuy-banner);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: var(--yellow); 
+  opacity: 0.18; 
+  pointer-events: none;
+  z-index: 0;
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
+[class*="message"] {
+  transition: border-left 0.1s ease-in-out;
+  border-left: 0px solid transparent;
+}
+
+[class*="message"]:hover {
+  background-color: transparent !important;
+  border-left: 4px solid var(--yellow);
+}
+
+[class*="mentioned"] {
+  background-color: rgba(242, 101, 34, 0.15) !important;
+  border-left: 4px solid var(--lit-orange) !important;
+}
+
+[class*="typing"] strong {
+  color: var(--yellow) !important;
+}
+
+[class*="upperContainer"] [class*="iconWrapper"] {
+  color: var(--yellow) !important;
+  transition: filter 0.2s ease;
+}
+
+[class*="upperContainer"] [class*="iconWrapper"]:hover {
+  filter: drop-shadow(0 0 5px var(--yellow));
+}
+
+[class*="scrollableContainer"] {
+  background: #111 !important;
+  border: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+[class*="scrollableContainer"]:focus-within {
+  border-color: var(--yellow) !important;
+}
+
+[class*="newMessagesBar"] {
+  background-color: var(--yellow) !important;
+}
+
+[class*="newMessagesBar"] button {
+  color: #000 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--yellow) !important;
+}
+
+[class*="appMount"] {
+  background: var(--bg-dark) !important;
+}
+
+body {
+  background: var(--bg-dark) !important;
+}
+
+[class*="sidebar"] {
+  background: #0d0d0d !important;
+}
+
+[class*="chatContent"] {
+  background: #0a0a0a !important;
+}
